@@ -10,6 +10,7 @@ import datetime
 import json
 import os
 import re
+import subprocess
 import sys
 
 SRC = os.path.dirname(os.path.abspath(__file__))
@@ -20,6 +21,7 @@ import guide_page  # noqa: E402
 SITE = 'https://anbertech.github.io/'
 BASE = SITE + 'NobetFormal/'
 EMAIL = 'destek.anbertech@gmail.com'
+OG_IMAGE = BASE + 'og.jpg'   # paylaşım görseli 1200x630 (ana sayfa ve rehberler)
 TOPICS = ('liste', 'adil')
 THEME = (":root{--bg:#f8fafc;--card:#ffffff;--soft:#eef2ff;--line:#e2e8f0;--ink:#1e293b;--muted:#475569;--acc:#4f46e5;"
          "--f-head:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--f-text:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;"
@@ -44,12 +46,11 @@ def main():
     for x in TOPICS:
         page = guide_page.render(code='tr', dirn='ltr', og_locale='tr_TR', lang_names={'tr': 'Türkçe'}, built=['tr'], x=x, t=t, topics=TOPICS,
                                  url_of=url_of, home_url=lambda c: BASE, cta_url=BASE, brand='Formal Nöbet Çözücü', site_name='Formal Nöbet Çözücü',
-                                 org=org, email=EMAIL, theme_css=THEME, analytics=GC, icon=BASE + 'favicon.png')
+                                 org=org, email=EMAIL, theme_css=THEME, analytics=GC, icon=BASE + 'favicon.png', og_image=OG_IMAGE)
         write(os.path.join(ROOT, t[f'{x}_slug'], 'index.html'), page)
-    today = datetime.date.today().isoformat()
-    urls = [BASE] + [url_of('tr', x) for x in TOPICS]
+    pages = [(BASE, 'index.html')] + [(url_of('tr', x), t[f'{x}_slug'] + '/index.html') for x in TOPICS]
     write(os.path.join(ROOT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-          ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+          ''.join(f'  <url><loc>{u}</loc><lastmod>{lastmod(rel)}</lastmod></url>\n' for u, rel in pages) + '</urlset>\n')
     # llms.txt: "## Guides" bölümünü yeniden yaz (dosyanın geri kalanı elle tutulur)
     p = os.path.join(ROOT, 'llms.txt')
     with open(p, encoding='utf-8') as f:
@@ -58,6 +59,20 @@ def main():
     llms += '\n## Guides (Turkish)\n\n' + ''.join(f'- [{t[f"{x}_name"]}]({url_of("tr", x)}): {t[f"{x}_card"]}\n' for x in TOPICS)
     write(p, llms)
     print('rehber:', ', '.join(t[f'{x}_slug'] for x in TOPICS))
+
+
+
+def lastmod(rel):
+    """Sayfanın gerçek son değişiklik tarihi (derleme tarihi değil): commit'lenmemiş değişiklik varsa bugün, yoksa son commit günü."""
+    p = os.path.join(ROOT, rel)
+    try:
+        if not subprocess.run(['git', 'status', '--porcelain', '--', p], cwd=ROOT, capture_output=True, text=True).stdout.strip():
+            d = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', p], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+            if d:
+                return d
+    except OSError:
+        pass
+    return datetime.date.today().isoformat()
 
 
 if __name__ == '__main__':
