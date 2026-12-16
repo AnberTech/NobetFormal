@@ -18,7 +18,7 @@ ROOT = os.path.dirname(SRC)
 sys.path.insert(0, SRC)
 import guide_page  # noqa: E402
 
-SITE = 'https://anbertech.github.io/'
+SITE = 'https://anbertech.app/'
 BASE = 'https://formalnobet.anbertech.app/'   # kendi alan adı (16.12.2026); SITE = AnberTech ana sayfası
 EMAIL = 'destek.anbertech@gmail.com'
 OG_IMAGE = BASE + 'og.jpg'   # paylaşım görseli 1200x630 (ana sayfa ve rehberler)
