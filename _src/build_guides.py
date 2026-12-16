@@ -19,14 +19,14 @@ sys.path.insert(0, SRC)
 import guide_page  # noqa: E402
 
 SITE = 'https://anbertech.github.io/'
-BASE = SITE + 'NobetFormal/'
+BASE = 'https://formalnobet.anbertech.app/'   # kendi alan adı (16.12.2026); SITE = AnberTech ana sayfası
 EMAIL = 'destek.anbertech@gmail.com'
 OG_IMAGE = BASE + 'og.jpg'   # paylaşım görseli 1200x630 (ana sayfa ve rehberler)
 TOPICS = ('liste', 'adil')
 THEME = (":root{--bg:#f8fafc;--card:#ffffff;--soft:#eef2ff;--line:#e2e8f0;--ink:#1e293b;--muted:#475569;--acc:#4f46e5;"
          "--f-head:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--f-text:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;"
          "--f-ui:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}")
-GC = '<script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n'
+GC = '<script>window.goatcounter={path:function(p){return "/NobetFormal"+p}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n'
 
 
 def write(path, text):
