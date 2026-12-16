@@ -21,7 +21,7 @@ import guide_page  # noqa: E402
 SITE = 'https://anbertech.app/'
 BASE = 'https://formalnobet.anbertech.app/'   # kendi alan adı (16.12.2026); SITE = AnberTech ana sayfası
 EMAIL = 'destek.anbertech@gmail.com'
-OG_IMAGE = BASE + 'og.jpg'   # paylaşım görseli 1200x630 (ana sayfa ve rehberler)
+OG_IMAGE = BASE + 'og.jpg?v=2'   # paylaşım görseli 1200x630 (ana sayfa ve rehberler)
 TOPICS = ('liste', 'adil')
 THEME = (":root{--bg:#f8fafc;--card:#ffffff;--soft:#eef2ff;--line:#e2e8f0;--ink:#1e293b;--muted:#475569;--acc:#4f46e5;"
          "--f-head:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--f-text:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;"
