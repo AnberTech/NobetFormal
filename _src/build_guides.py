@@ -28,6 +28,13 @@ THEME = (":root{--bg:#f8fafc;--card:#ffffff;--soft:#eef2ff;--line:#e2e8f0;--ink:
          "--f-ui:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}")
 GC = '<script>window.goatcounter={path:function(p){return "/NobetFormal"+p}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n'
 
+IKON = '''<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Formal Nöbet">
+'''
+
 
 def write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -46,7 +53,7 @@ def main():
     for x in TOPICS:
         page = guide_page.render(code='tr', dirn='ltr', og_locale='tr_TR', lang_names={'tr': 'Türkçe'}, built=['tr'], x=x, t=t, topics=TOPICS,
                                  url_of=url_of, home_url=lambda c: BASE, cta_url=BASE, brand='Formal Nöbet Çözücü', site_name='Formal Nöbet Çözücü',
-                                 org=org, email=EMAIL, theme_css=THEME, analytics=GC, icon=BASE + 'favicon.png', og_image=OG_IMAGE)
+                                 org=org, email=EMAIL, theme_css=THEME, analytics=GC, icon='', extra_head=IKON, og_image=OG_IMAGE)
         write(os.path.join(ROOT, t[f'{x}_slug'], 'index.html'), page)
     pages = [(BASE, 'index.html')] + [(url_of('tr', x), t[f'{x}_slug'] + '/index.html') for x in TOPICS]
     write(os.path.join(ROOT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

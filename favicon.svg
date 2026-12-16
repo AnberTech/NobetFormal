@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="On Duty Solver">
+  <title>On Duty Solver</title>
+  <defs>
+    <linearGradient id="silver" x1="9%" y1="0%" x2="91%" y2="100%">
+      <stop offset="0" stop-color="#aaa9ae"/>
+      <stop offset="0.21" stop-color="#c0bfc3"/>
+      <stop offset="0.34" stop-color="#ccccd0"/>
+      <stop offset="0.46" stop-color="#e1e0e4"/>
+      <stop offset="0.58" stop-color="#c1c0c4"/>
+      <stop offset="0.81" stop-color="#a9a8ad"/>
+      <stop offset="1" stop-color="#c3c3c6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="9%" y1="0%" x2="91%" y2="100%">
+      <stop offset="0" stop-color="#b17a26"/>
+      <stop offset="0.21" stop-color="#dd9f34"/>
+      <stop offset="0.34" stop-color="#f3b94d"/>
+      <stop offset="0.46" stop-color="#ffde88"/>
+      <stop offset="0.58" stop-color="#e7ad46"/>
+      <stop offset="0.81" stop-color="#af7422"/>
+      <stop offset="1" stop-color="#d69a39"/>
+    </linearGradient>
+    <linearGradient id="aqua" x1="9%" y1="0%" x2="91%" y2="100%">
+      <stop offset="0" stop-color="#008f9b"/>
+      <stop offset="0.21" stop-color="#08aebb"/>
+      <stop offset="0.34" stop-color="#0fc9d6"/>
+      <stop offset="0.46" stop-color="#19e6ef"/>
+      <stop offset="0.58" stop-color="#08bdcc"/>
+      <stop offset="0.81" stop-color="#0196a6"/>
+      <stop offset="1" stop-color="#0cb6bf"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="9%" y1="0%" x2="91%" y2="100%">
+      <stop offset="0" stop-color="#703497"/>
+      <stop offset="0.21" stop-color="#9751bc"/>
+      <stop offset="0.34" stop-color="#b765d1"/>
+      <stop offset="0.46" stop-color="#df8cf5"/>
+      <stop offset="0.58" stop-color="#ba60d0"/>
+      <stop offset="0.81" stop-color="#843a9e"/>
+      <stop offset="1" stop-color="#9b4fb6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="#171E3A"/>
+  <rect x="5" y="5" width="16" height="16" rx="3.4" fill="url(#gold)"/>
+  <rect x="24" y="5" width="16" height="16" rx="3.4" fill="url(#silver)"/>
+  <rect x="43" y="5" width="16" height="16" rx="3.4" fill="url(#silver)"/>
+  <rect x="5" y="24" width="16" height="16" rx="3.4" fill="url(#silver)"/>
+  <rect x="24" y="24" width="16" height="16" rx="3.4" fill="url(#aqua)"/>
+  <rect x="43" y="24" width="16" height="16" rx="3.4" fill="url(#silver)"/>
+  <rect x="5" y="43" width="16" height="16" rx="3.4" fill="url(#silver)"/>
+  <rect x="24" y="43" width="16" height="16" rx="3.4" fill="url(#silver)"/>
+  <rect x="43" y="43" width="16" height="16" rx="3.4" fill="url(#violet)"/>
+</svg>
