@@ -54,6 +54,8 @@ def main():
         page = guide_page.render(code='tr', dirn='ltr', og_locale='tr_TR', lang_names={'tr': 'Türkçe'}, built=['tr'], x=x, t=t, topics=TOPICS,
                                  url_of=url_of, home_url=lambda c: BASE, cta_url=BASE, brand='Formal Nöbet Çözücü', site_name='Formal Nöbet Çözücü',
                                  org=org, email=EMAIL, theme_css=THEME, analytics=GC, icon='', extra_head=IKON, og_image=OG_IMAGE)
+        # anbertech.app kartındaki "Ek mesai hesabı" bağlantısı bu başlığa iner (#ek-mesai)
+        page = page.replace('<h2>Ek mesai hedefi ve gün türleri</h2>', '<h2 id="ek-mesai">Ek mesai hedefi ve gün türleri</h2>')
         write(os.path.join(ROOT, t[f'{x}_slug'], 'index.html'), page)
     pages = [(BASE, 'index.html')] + [(url_of('tr', x), t[f'{x}_slug'] + '/index.html') for x in TOPICS]
     write(os.path.join(ROOT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
