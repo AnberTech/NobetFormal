@@ -13,7 +13,7 @@
  "liste_title": "Aylık Nöbet Listesi Nasıl Hazırlanır? | Nöbet Çözücü",
  "liste_desc": "Hastane bölümleri için aylık nöbet listesi nasıl hazırlanır? Gerekli bilgiler, elle hazırlamanın zorlukları, kontrol listesi ve Nöbet Çözücü ile adımlar.",
  "liste_h1": "Aylık nöbet listesi nasıl hazırlanır?",
- "liste_lead": "Aylık nöbet listesi; izinleri, dinlenme günlerini ve herkesin ek mesai hedefini aynı anda gözetmeyi gerektirir. Hangi bilgilerin gerektiğini ve listeyi nasıl denetleyeceğinizi anlatıyoruz.",
+ "liste_lead": "Aylık nöbet listesi için önce nöbet tutacakları, izin ve rapor günlerini, sabit nöbetleri, ek mesai hedeflerini ve önceki ayın son nöbetlerini toplayın. Sonra her güne en az bir kişi yazın, nöbetler arasında dinlenme bırakın ve hafta sonlarını dengeleyin.",
  "liste_card": "Gerekli bilgiler, elle hazırlamanın zorlukları ve kontrol listesi.",
  "liste_body": [
   [
@@ -82,7 +82,7 @@
  "adil_title": "Adil Nöbet Dağılımı Nasıl Yapılır? | Nöbet Çözücü",
  "adil_desc": "Nöbetler adil nasıl dağıtılır? Ek mesai hedefi, izinler, hafta sonu ve bayram yükünün dengelenmesi, dinlenme ve şeffaflık için pratik bir rehber.",
  "adil_h1": "Adil nöbet dağılımı nasıl yapılır?",
- "adil_lead": "Adil bir nöbet listesi yalnız nöbet sayısını eşitlemek değildir; hafta sonu, bayram ve ağır günlerin yükü de dengelenmelidir. Neleri gözetmeniz gerektiğini anlatıyoruz.",
+ "adil_lead": "Adil nöbet dağılımı dört şeyi birlikte dengeler: nöbet sayısı, ağır günler, hafta sonu ve bayram nöbetleri, ek mesai saati. Yalnız nöbet sayısını eşitlemek yetmez; izinler de listeden önce hesaba katılmalıdır.",
  "adil_card": "Ek mesai hedefi, hafta sonu ve bayram yükü, dinlenme ve şeffaflık.",
  "adil_body": [
   [
