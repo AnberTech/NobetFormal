@@ -49,7 +49,7 @@ def main():
     if errs:
         sys.exit('guides/tr.json hatalı:\n  ' + '\n  '.join(errs))
     url_of = lambda c, x: BASE + t[f'{x}_slug'] + '/'
-    org = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'AnberTech', 'url': SITE, 'email': EMAIL}
+    org = {'@type': 'Organization', '@id': SITE + '#org', 'name': 'AnberTech', 'url': SITE, 'email': EMAIL, 'sameAs': ['https://apps.apple.com/developer/id1811127694', 'https://play.google.com/store/apps/dev?id=8544528764901482268', 'https://github.com/AnberTech', 'https://alternativeto.net/user/anbertech/']}
     for x in TOPICS:
         page = guide_page.render(code='tr', dirn='ltr', og_locale='tr_TR', lang_names={'tr': 'Türkçe'}, built=['tr'], x=x, t=t, topics=TOPICS,
                                  url_of=url_of, home_url=lambda c: BASE, cta_url=BASE, brand='Formal Nöbet Çözücü', site_name='Formal Nöbet Çözücü',
