@@ -17,7 +17,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","logo":"https://anbertech.app/assets/img/icon-512.png"},{"@type":"WebApplication","@id":"https://formalnobet.anbertech.app/#app","name":"Formal Nöbet Çözücü","url":"https://formalnobet.anbertech.app/","description":"Hastane servisleri için aylık nöbet listesini ek mesai hedeflerine, izinlere ve resmî tatillere göre dengeli dağıtır. Kurulum gerektirmez.","applicationCategory":"BusinessApplication","operatingSystem":"Web","browserRequirements":"Modern bir web tarayıcısı","inLanguage":"tr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"image":"https://formalnobet.anbertech.app/og.jpg?v=2","featureList":["Hekimleri tek tek ya da Excel'den yapıştırarak ekleme","8, 16 ve 24 saatlik nöbetler","İzin, rapor ve sabit nöbetleri kilitleme","Nöbet ertesi dinlenme ve resmî tatil hesabı","Otomatik dağıtım ve hakem raporu","PDF ve Excel çıktısı, sürüm arşivi"],"author":{"@id":"https://anbertech.app/#org"},"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"WebPage","@id":"https://formalnobet.anbertech.app/#page","url":"https://formalnobet.anbertech.app/","name":"Formal Nöbet Çözücü – Ücretsiz Aylık Nöbet Listesi Hazırlama","description":"Hastane bölümleri için aylık nöbet listesini ek mesai hedeflerine, izinlere ve dinlenme kurallarına göre dengeli hazırlar. Ücretsiz, kurulumsuz.","inLanguage":"tr","about":{"@id":"https://formalnobet.anbertech.app/#app"},"publisher":{"@id":"https://anbertech.app/#org"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","logo":"https://anbertech.app/assets/img/icon-512.png"},{"@type":"WebApplication","@id":"https://formalnobet.anbertech.app/#app","name":"Formal Nöbet Çözücü","alternateName":"Resmî Liste Yapıcı","url":"https://formalnobet.anbertech.app/","description":"Hastane servisleri için aylık nöbet listesini ek mesai hedeflerine, izinlere ve resmî tatillere göre dengeli dağıtır. Kurulum gerektirmez.","applicationCategory":"BusinessApplication","operatingSystem":"Web","browserRequirements":"Modern bir web tarayıcısı","inLanguage":"tr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"image":"https://formalnobet.anbertech.app/og.jpg?v=2","featureList":["Hekimleri tek tek ya da Excel'den yapıştırarak ekleme","8, 16 ve 24 saatlik nöbetler","İzin, rapor ve sabit nöbetleri kilitleme","Nöbet ertesi dinlenme ve resmî tatil hesabı","Otomatik dağıtım ve hakem raporu","PDF ve Excel çıktısı, sürüm arşivi"],"author":{"@id":"https://anbertech.app/#org"},"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"WebPage","@id":"https://formalnobet.anbertech.app/#page","url":"https://formalnobet.anbertech.app/","name":"Formal Nöbet Çözücü – Ücretsiz Aylık Nöbet Listesi Hazırlama","description":"Hastane bölümleri için aylık nöbet listesini ek mesai hedeflerine, izinlere ve dinlenme kurallarına göre dengeli hazırlar. Ücretsiz, kurulumsuz.","inLanguage":"tr","about":{"@id":"https://formalnobet.anbertech.app/#app"},"publisher":{"@id":"https://anbertech.app/#org"}}]}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0f172a">
 
@@ -412,7 +412,7 @@
               <span class="text-[13px] font-bold text-indigo-200 tracking-tight truncate">Formal Nöbet Çözücü</span>
               <span class="version-chip text-[9px] font-bold px-1.5 py-0.5 rounded-md">V1.0</span>
             </div>
-            <div class="hidden sm:block text-[10px] text-slate-400 font-medium mt-1 leading-none">Hekim Çalışma ve Nöbet Optimizasyon Sistemi</div>
+            <h1 class="text-[10px] text-slate-400 font-medium mt-1 leading-tight">Ücretsiz aylık nöbet listesi hazırlama programı</h1>
           </div>
         </div>
         <div class="flex items-center gap-2 text-[10px] font-medium shrink-0">
@@ -696,6 +696,10 @@
     <div class="no-print flex items-center justify-center gap-1.5 text-[10px] text-slate-400 pt-1 pb-2">
       <span class="font-bold text-slate-500">AnberTech</span><span>·</span><span>Formal Nöbet Çözücü V1.0</span>
     </div>
+    <nav class="no-print flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-slate-500 pb-3" aria-label="Rehberler">
+      <a class="underline hover:text-slate-800" href="/nobet-listesi-hazirlama/">Aylık nöbet listesi nasıl hazırlanır?</a>
+      <a class="underline hover:text-slate-800" href="/adil-nobet-dagilimi/">Adil nöbet dağılımı nasıl yapılır?</a>
+    </nav>
   </div>
 
   <!-- ARŞİV MODAL PENCERESİ -->
@@ -3489,7 +3493,7 @@
       const pass = res.totalErr === 0;
 
       let html = `<div style="font-family:ui-sans-serif,system-ui;padding:24px;max-width:1000px;margin:0 auto">
-        <h1 style="font-size:20px;font-weight:800;margin-bottom:4px">Formal Nöbet Çözücü — Dahili Test</h1>
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:4px">Formal Nöbet Çözücü — Dahili Test</h2>
         <p style="font-size:12px;color:#64748b;margin-bottom:16px">${res.totalRun} liste üretildi · ${secs} sn</p>
         <div style="padding:12px 16px;border-radius:10px;margin-bottom:16px;font-weight:800;
           background:${pass ? '#ecfdf5' : '#fef2f2'};color:${pass ? '#047857' : '#b91c1c'};
